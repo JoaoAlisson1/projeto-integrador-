@@ -1,0 +1,233 @@
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: sans-serif;
+    padding: 0 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.title {
+    color: #333;
+    margin: 0;
+}
+
+.btnNovo {
+    padding: 10px 15px;
+    cursor: pointer;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.noData {
+    color: #666;
+    font-style: italic;
+    padding: 20px 0;
+}
+
+.searchContainer {
+    margin-bottom: 20px;
+    display: flex;
+    width: 100%;
+}
+
+.searchWrapper {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 10px 15px 10px 38px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.searchInput:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 5px rgba(46, 125, 50, 0.1);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    border: 1px solid #eee;
+    table-layout: fixed;
+    background-color: white;
+}
+
+.table th,
+.table td {
+    padding: 12px 10px;
+    border: 1px solid #eee;
+    word-wrap: break-word;
+}
+
+.table thead tr {
+    background-color: #f2f2f2;
+    color: #444;
+}
+
+/* Definição de larguras das colunas */
+.table th:nth-child(1) { width: 20%; }
+.table th:nth-child(2) { width: 15%; }
+.table th:nth-child(3) { width: 45%; }
+.table th:nth-child(4) { width: 20%; }
+
+.nomeDoenca {
+    font-weight: 600;
+    color: #1b5e20;
+}
+
+.badgeAgente {
+    display: inline-block;
+    white-space: nowrap;
+    background-color: #e8f5e9;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.descricao {
+    color: #555;
+    line-height: 1.4;
+}
+
+.acoesCell {
+    text-align: center;
+}
+
+.acoesContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.btnEditar, .btnExcluir {
+    padding: 6px 10px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.btnEditar { background-color: #2e7d32; }
+.btnEditar:hover { background-color: #1b5e20; }
+
+.btnExcluir { background-color: #e53935; }
+.btnExcluir:hover { background-color: #b71c1c; }
+
+.formContainer {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.btnVoltarLink {
+    background: none;
+    border: none;
+    color: #2e7d32;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+}
+
+.formCard {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.formTitle {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #2e7d32;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.formGroup label {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+.inputField {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.inputField:focus {
+    border-color: #2e7d32;
+}
+
+.btnSalvarForm {
+    width: 100%;
+    padding: 12px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btnSalvarForm:hover {
+    background-color: #1b5e20;
+}

@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 0 40px 0;
+}
+
+.heroTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #1B4332;
+    margin-bottom: 12px;
+}
+
+.heroSubtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    color: #D4A574;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.infoSection {
+    background-color: #f1f8e9;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #1B4332;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+.infoSection h2 {
+    font-family: 'Playfair Display', serif;
+    color: #1B4332;
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+.infoSection p {
+    font-family: 'Inter', sans-serif;
+    color: #555;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.infoSection p:last-child {
+    margin-bottom: 0;
+}
+
+.infoSection strong {
+    color: #1B4332;
+    font-weight: 600;
+}
+
+.featuresGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.featureCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 28px 20px;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    background: #ffffff;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.featureCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(27, 67, 50, 0.1);
+    border-color: #52B788;
+}
+
+.featureIcon {
+    font-size: 2rem;
+    color: #1B4332;
+    margin-bottom: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: color 0.3s ease;
+}
+
+.featureCard:hover .featureIcon {
+    color: #52B788;
+}
+
+.featureCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #1B4332;
+    margin: 12px 0 8px 0;
+    font-weight: 700;
+}
+
+.featureCard p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #777;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+    .heroTitle {
+        font-size: 2rem;
+    }
+
+    .heroSubtitle {
+        font-size: 0.95rem;
+    }
+
+    .infoSection {
+        padding: 24px;
+        margin-bottom: 40px;
+    }
+
+    .infoSection h2 {
+        font-size: 1.4rem;
+    }
+
+    .featuresGrid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .featureCard {
+        padding: 24px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .heroTitle {
+        font-size: 1.8rem;
+    }
+
+    .heroSubtitle {
+        font-size: 0.9rem;
+    }
+
+    .infoSection h2 {
+        font-size: 1.2rem;
+    }
+
+    .infoSection p {
+        font-size: 0.9rem;
+    }
+
+    .featureCard h3 {
+        font-size: 1.1rem;
+    }
+
+    .featureCard p {
+        font-size: 0.85rem;
+    }
+}

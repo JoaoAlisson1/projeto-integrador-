@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: bioreceitas_db
+    environment:
+      POSTGRES_DB: banco_insumos
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./carga_inicial.sql:/docker-entrypoint-initdb.d/carga_inicial.sql
+
+  backend:
+    build:
+      context: ./BioReceitas
+      dockerfile: Dockerfile
+    container_name: bioreceitas_backend
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/banco_insumos
+      - SPRING_DATASOURCE_USERNAME=postgres
+      - SPRING_DATASOURCE_PASSWORD=1234
+
+  frontend:
+    build:
+      context: ./bioreceitas-front-rt
+      dockerfile: Dockerfile
+    container_name: bioreceitas_frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./bioreceitas-front-rt:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
